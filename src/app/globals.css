@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-charcoal antialiased;
+  }
+
+  ::selection {
+    @apply bg-sage-light text-sage-deep;
+  }
+}
+
+@layer components {
+  /* Shared page-width container */
+  .container-content {
+    @apply mx-auto w-full max-w-content px-5 sm:px-8;
+  }
+
+  /* Small uppercase label above section headings */
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.22em] text-bronze;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-sage-dark px-7 py-3 text-sm font-semibold tracking-wide text-cream transition-colors hover:bg-sage-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sage-dark;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-full border border-sage-dark px-7 py-3 text-sm font-semibold tracking-wide text-sage-deep transition-colors hover:bg-sage-dark hover:text-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sage-dark;
+  }
+}
